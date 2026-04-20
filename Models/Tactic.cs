@@ -8,7 +8,7 @@ public class Tactic
     public string Description { get; set; }
 
     // Automatically derived paths based on your requirements
-    public string ImagePath => $"images/{Formation}/{Slug.ToLower()}.jpg";
+    public string ImagePath => $"images/{Formation}/{Slug.ToLower()}.webp";
     public string DownloadUrl => $"tactics/{Formation}/{Slug.ToLower()}.fmf";
 
     public List<PlayerRole> InPossessionRoles { get; set; } = new();

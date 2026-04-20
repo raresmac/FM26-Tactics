@@ -54,5 +54,5 @@ FM26_Tactics/
 │   ├── FormationDetail    # Tactic listing cards for specific shapes (e.g., 3-4-3)
 │   └── TacticView.razor   # The "Perfect Version" dynamic tactical template
 └── wwwroot/
-    ├── images/            # Organized shots (images/{formation}/{slug}.jpg)
+    ├── images/            # Organized shots (images/{formation}/{slug}.webp)
     └── tactics/           # Downloadable .fmf files (tactics/{formation}/{slug}.fmf)

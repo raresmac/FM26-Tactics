@@ -6,9 +6,6 @@ public class TacticService
 {
     private readonly List<Tactic> _tactics = new()
     {
-        // ==========================================
-        // 1. JACKET TACTIC (Current)
-        // ==========================================
         new Tactic
         {
             Title = "Jacket",
@@ -61,43 +58,59 @@ public class TacticService
                 } }
             }
         },
-
-        // ==========================================
-        // ADD NEW TACTICS HERE (BLANK TEMPLATE BELOW)
-        // ==========================================
-        //new Tactic
-        //{
-        //    Title = "Protector",
-        //    Slug = "Protector",
-        //    Formation = "3-4-3",
-        //    Description = "Brief description here.",
-        //    InPossessionRoles = new() {
-        //        new PlayerRole { Position = "GK", Role = "GK", FullName = "Goalkeeper", X = 50, Y = 5 },
-        //        // ... add 10 more players
-        //    },
-        //    OutOfPossessionRoles = new() {
-        //        new PlayerRole { Position = "GK", Role = "GK", FullName = "Goalkeeper", X = 50, Y = 5 },
-        //        // ... add 10 more players (Ensure same order as InPossession for smooth sliding)
-        //    },
-        //    InPossessionInstructions = new() {
-        //        { "Passing Directness", "Shorter" }, { "Tempo", "Higher" }, { "Attacking Width", "Fairly Narrow" },
-        //        { "Attacking Transition", "Counter" }, { "Creative Freedom", "Disciplined" }, { "Time Wasting", "Never" },
-        //        { "Play for Set Pieces", "Yes" }, { "Build-up Strategy", "Play Out Of Defence" }, { "Goal Kicks", "Short" },
-        //        { "GK Distribution (Speed)", "Take Short Kicks" }, { "GK Distribution", "Center Backs" }, { "Supporting Runs", "Get Forward" },
-        //        { "Dribbling", "Run At Defence" }, { "Progress Through", "Middle" }, { "Pass Reception", "To Feet" },
-        //        { "Patience", "Work Ball Into Box" }, { "Shots from Distance", "Shoot Less" }, { "Crossing Style", "Low Crosses" }
-        //    },
-        //    OutOfPossessionInstructions = new() {
-        //        { "Line of Engagement", "Mid Press" }, { "Defensive Line", "Standard" }, { "Defensive Line Behaviour", "Step Up" },
-        //        { "Trigger Press", "Often" }, { "Defensive Transition", "Regroup" }, { "Tackling", "Stay On Feet" },
-        //        { "Cross Engagement", "Prevent Crosses" }, { "Pressing Trap", "Trap Inside" }, { "Short Goalkeeper Distribution", "Yes" }
-        //    },
-        //    TestResults = new() { 
-        //        { "Test Team Name", new() { 
-        //            new LeagueTableEntry { Position = 1, TeamName = "Test Team Name", Pld = 38, Won = 20, Drn = 10, Lst = 8, For = 60, xG = 58.5, Ag = 30, xGA = 32.1, Pts = 70, XPTS = 68.4 }
-        //        } } 
-        //    }
-        //},
+        
+        new Tactic
+        {
+            Title = "Iron Maiden",
+            Slug = "IronMaiden",
+            Formation = "3-5-2",
+            Description = "Lone midfielder surrounded by pure force.",
+            InPossessionRoles = new() {
+                new PlayerRole { Position = "GK", Role = "BGK", FullName = "Ball-Playing Goalkeeper", X = 50, Y = 5 },
+                new PlayerRole { Position = "CB", Role = "OCB", FullName = "Overlapping Centre-Back", X = 35, Y = 25, PlayerInstructions = new() { "Passing Risk - Take More Risks" } },
+                new PlayerRole { Position = "CB", Role = "BCB", FullName = "Ball-Playing Centre-Back", X = 50, Y = 20 },
+                new PlayerRole { Position = "CB", Role = "OCB", FullName = "Overlapping Centre-Back", X = 65, Y = 25, PlayerInstructions = new() { "Passing Risk - Take More Risks" } },
+                new PlayerRole { Position = "WBL", Role = "WB", FullName = "Wing-Back", X = 20, Y = 45, PlayerInstructions = new() { "Attacking Width - Sit Narrower" } },
+                new PlayerRole { Position = "WBR", Role = "WB", FullName = "Wing-Back", X = 80, Y = 45, PlayerInstructions = new() { "Attacking Width - Sit Narrower" } },
+                new PlayerRole { Position = "MC", Role = "AM", FullName = "Attacking Midfielder", X = 50, Y = 60 },
+                new PlayerRole { Position = "AML", Role = "IW", FullName = "Inverted Winger", X = 15, Y = 80, PlayerInstructions = new() { "Attacking Width - Stay Wider" } },
+                new PlayerRole { Position = "AMR", Role = "IW", FullName = "Inverted Winger", X = 85, Y = 80, PlayerInstructions = new() { "Attacking Width - Stay Wider" } },
+                new PlayerRole { Position = "STCL", Role = "CHF", FullName = "Channel Forward", X = 40, Y = 90 },
+                new PlayerRole { Position = "STCR", Role = "P", FullName = "Poacher", X = 60, Y = 90 },
+            },
+            OutOfPossessionRoles = new() {
+                new PlayerRole { Position = "GK", Role = "GK", FullName = "Goalkeeper", X = 50, Y = 5 },
+                new PlayerRole { Position = "CB", Role = "CB", FullName = "Centre-Back", X = 35, Y = 20, PlayerInstructions = new() { "Passing Risk - Take More Risks" } },
+                new PlayerRole { Position = "CB", Role = "CB", FullName = "Centre-Back", X = 50, Y = 20 },
+                new PlayerRole { Position = "CB", Role = "CB", FullName = "Centre-Back", X = 65, Y = 20, PlayerInstructions = new() { "Passing Risk - Take More Risks" } },
+                new PlayerRole { Position = "LB", Role = "FB", FullName = "Full Back", X = 15, Y = 25, PlayerInstructions = new() { "Attacking Width - Sit Narrower" } },
+                new PlayerRole { Position = "RB", Role = "FB", FullName = "Full Back", X = 85, Y = 25, PlayerInstructions = new() { "Attacking Width - Sit Narrower" } },
+                new PlayerRole { Position = "DMC", Role = "DM", FullName = "Defensive Midfielder", X = 50, Y = 35 },
+                new PlayerRole { Position = "ML", Role = "OWM", FullName = "Wide Outlet Wide Midfielder", X = 10, Y = 60, PlayerInstructions = new() { "Attacking Width - Stay Wider" } },
+                new PlayerRole { Position = "MR", Role = "OWM", FullName = "Wide Outlet Wide Midfielder", X = 90, Y = 60, PlayerInstructions = new() { "Attacking Width - Stay Wider" } },
+                new PlayerRole { Position = "AMCL", Role = "AM", FullName = "Attacking Midfielder", X = 40, Y = 75 },
+                new PlayerRole { Position = "AMCR", Role = "OAM", FullName = "Central Outler Attacking Midfielder", X = 60, Y = 80 },
+            },
+            InPossessionInstructions = new() {
+                { "Passing Directness", "More Direct" }, { "Tempo", "Much Higher" }, { "Attacking Width", "Much Wider" },
+                { "Attacking Transition", "Counter" }, { "Creative Freedom", "Balanced" }, { "Time Wasting", "Never" },
+                { "Play for Set Pieces", "Keep Ball in Play" }, { "Build-up Strategy", "Play Through Press" }, { "Goal Kicks", "Short" },
+                { "GK Distribution (Speed)", "Balanced" }, { "GK Distribution", "Center-Backs" }, { "Supporting Runs", "Balanced" },
+                { "Dribbling", "Encourage" }, { "Progress Through", "Balanced" }, { "Pass Reception", "Pass Into Space" },
+                { "Patience", "Work Ball Into Box" }, { "Shots from Distance", "Discourage" }, { "Crossing Style", "Low Crosses" }
+            },
+            OutOfPossessionInstructions = new() {
+                { "Line of Engagement", "High Press" }, { "Defensive Line", "Lower" }, { "Defensive Line Behaviour", "Step Up More" },
+                { "Trigger Press", "Much More Often" }, { "Defensive Transition", "Counter-Press" }, { "Tackling", "Get Stuck In" },
+                { "Cross Engagement", "Invite Crosses" }, { "Pressing Trap", "Balanced" }, { "Short Goalkeeper Distribution", "Yes" }
+            },
+            TestResults = new() {
+                { "Manchester City", new() {
+                    new LeagueTableEntry { Position = 1, TeamName = "Manchester City", Pld = 38, Won = 28, Drn = 3, Lst = 7, For = 118, xG = 101.76, Ag = 46, xGA = 57.03, Pts = 87, XPTS = 71.68 },
+                    new LeagueTableEntry { Position = 2, TeamName = "Arsenal", Pld = 38, Won = 26, Drn = 7, Lst = 5, For = 90, xG = 73.02, Ag = 34, xGA = 36.04, Pts = 85, XPTS = 73.25 }
+                } }
+            }
+        },
 
         // ==========================================
         // ADD NEW TACTICS HERE (BLANK TEMPLATE BELOW)
