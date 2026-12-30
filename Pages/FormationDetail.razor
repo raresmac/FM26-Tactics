@@ -40,7 +40,7 @@
 </div>
 
 @code {
-    [Parameter] public string FormationName { get; set; }
+    [Parameter] public string FormationName { get; set; } = string.Empty;
 
     // This now pulls directly from your Service!
     private List<Tactic> FilteredTactics => TacticService.GetTacticsByFormation(FormationName);

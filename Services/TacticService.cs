@@ -152,7 +152,7 @@ public class TacticService
         */
     };
 
-    public Tactic GetTacticBySlug(string slug) => _tactics.FirstOrDefault(t => t.Slug.Equals(slug, StringComparison.OrdinalIgnoreCase));
+    public Tactic? GetTacticBySlug(string slug) => _tactics.FirstOrDefault(t => t.Slug.Equals(slug, StringComparison.OrdinalIgnoreCase));
     public List<Tactic> GetTacticsByFormation(string formation) => _tactics.Where(t => t.Formation == formation).ToList();
 
     // ===================================================================================

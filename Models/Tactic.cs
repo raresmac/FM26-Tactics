@@ -2,10 +2,10 @@
 
 public class Tactic
 {
-    public string Title { get; set; }
-    public string Formation { get; set; }
-    public string Slug { get; set; }
-    public string Description { get; set; }
+    public string Title { get; set; } = string.Empty;
+    public string Formation { get; set; } = string.Empty;
+    public string Slug { get; set; } = string.Empty;
+    public string Description { get; set; } = string.Empty;
 
     // Automatically derived paths based on your requirements
     public string ImagePath => $"images/{Formation}/{Slug.ToLower()}.webp";
@@ -22,9 +22,9 @@ public class Tactic
 
 public class PlayerRole
 {
-    public string Position { get; set; }
-    public string Role { get; set; }
-    public string FullName { get; set; }
+    public string Position { get; set; } = string.Empty;
+    public string Role { get; set; } = string.Empty;
+    public string FullName { get; set; } = string.Empty;
     public int X { get; set; }
     public int Y { get; set; }
     public List<string> PlayerInstructions { get; set; } = new();
@@ -33,7 +33,7 @@ public class PlayerRole
 public class LeagueTableEntry
 {
     public int Position { get; set; }
-    public string TeamName { get; set; }
+    public string TeamName { get; set; } = string.Empty;
     public int Pld { get; set; }
     public int Won { get; set; }
     public int Drn { get; set; }
